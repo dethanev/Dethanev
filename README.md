@@ -45,16 +45,16 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 16 August 2025 - To: 25 December 2026
+From: 16 August 2025 - To: 26 December 2026
 
-Total Time: 262 hrs 42 mins
+Total Time: 276 hrs 54 mins
 
-Python                     47 hrs 56 mins        ████▒░░░░░░░░░░░░░░░░░░░░   17.58 %
-Java                       43 hrs 29 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.95 %
-Dart                       33 hrs 14 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.19 %
-Astro                      18 hrs 8 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.65 %
-Swift                      15 hrs 19 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.62 %
-Other                      9 hrs 57 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 %
+Python                     48 hrs 43 mins        ████▒░░░░░░░░░░░░░░░░░░░░   16.90 %
+Java                       43 hrs 29 mins        ███▓░░░░░░░░░░░░░░░░░░░░░   15.09 %
+Dart                       33 hrs 14 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.53 %
+Astro                      18 hrs 8 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.29 %
+Swift                      15 hrs 19 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.32 %
+Other                      11 hrs 26 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 %
 ```
 
 <!--END_SECTION:waka-->
